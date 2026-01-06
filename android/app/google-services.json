@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "699085247190",
+    "project_id": "blackjack-app-91444",
+    "storage_bucket": "blackjack-app-91444.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:699085247190:android:2daf1d8c5b709e25bbaf77",
+        "android_client_info": {
+          "package_name": "com.example.blackjack_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCJpz_uSOM4PnH17DHHfMNnJN0UFjT3JE4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
